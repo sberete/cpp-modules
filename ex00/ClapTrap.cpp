@@ -1,8 +1,6 @@
 #include "ClapTrap.hpp"
 
-
-ClapTrap::ClapTrap(const std::string& name) 
-    : _name(name), _HitPoint(10), _EnergyPoint(10), _AttakDamage(0) 
+ClapTrap::ClapTrap(const std::string& name) : _name(name), _HitPoint(10), _EnergyPoint(10), _AttakDamage(0) 
 {
     std::cout << "ClapTrap " << _name << " has been created." << std::endl;
 }

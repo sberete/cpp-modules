@@ -15,8 +15,8 @@ class ClapTrap
 
     private:
         std::string _name;
-        unsigned int _EnergyPoint;
         unsigned int _HitPoint;
+        unsigned int _EnergyPoint;
         unsigned int _AttakDamage;
 };
 
