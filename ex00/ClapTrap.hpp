@@ -7,17 +7,22 @@
 class ClapTrap
 {
     public:
+        ClapTrap();
         ClapTrap(const std::string& name);
+        ClapTrap(ClapTrap const &);
         ~ClapTrap();
+        
         void attack(const std::string& target);
         void takeDamage(unsigned int amount);
         void beRepaired(unsigned int amount);
 
+        ClapTrap & operator=(ClapTrap const &);
+
     private:
         std::string _name;
-        unsigned int _HitPoint;
-        unsigned int _EnergyPoint;
-        unsigned int _AttakDamage;
+        unsigned int _hitPoint;
+        unsigned int _energyPoint;
+        unsigned int _attakDamage;
 };
 
 #endif
