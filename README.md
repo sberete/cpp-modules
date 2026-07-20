@@ -26,6 +26,5 @@ cd ex02 && make
 ## Constraints
 
 - Follows the 42 Norm
-- - Compiles without errors or warnings (`-Wall -Wextra -Werror`)
-  - - C++98 standard
-    - 
+- Compiles without errors or warnings (`-Wall -Wextra -Werror`)
+- C++98 standard
