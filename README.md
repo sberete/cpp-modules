@@ -1,7 +1,7 @@
 # cpp-modules
 
 My C++ object-oriented learning path, from the 42 curriculum, in one place:
-eight modules, thirty exercises, each one a small program built to make one
+ten modules, thirty-eight exercises, each one a small program built to make one
 idea of C++ explicit — classes, references, inheritance, polymorphism,
 exceptions, casts, templates, the STL, and finally the algorithms that tie
 them together.
@@ -28,6 +28,8 @@ here too: each module was imported with `git subtree`, so
 |---|---|---|
 | [Module-00](Module-00/) | Namespaces, classes, member functions, streams | `megaphone` (the first program: strings, streams, namespaces), a `PhoneBook` with `Contact` class and `std::iostream`, and an `Account` class that reproduces a given log exactly |
 | [Module-01](Module-01/) | Memory allocation, references, pointers to members | `Zombie` on the stack and on the heap, a zombie horde allocated in one go, references, `Weapon` with `HumanA`/`HumanB`, a `sed`-like file replacer, and `Harl` filtered by log level |
+| [Module-02](Module-02/) | Ad-hoc polymorphism, operator overloading, the canonical class form | A fixed-point number class (`Fixed`) with constructors, copy, assignment, destructor, comparison and arithmetic operators, then a point-in-triangle test built on it |
+| [Module-03](Module-03/) | Inheritance | `ClapTrap`, then `ScavTrap` and `FragTrap` derived from it, then `DiamondTrap` and the diamond problem solved with virtual inheritance |
 | [Module-04](Module-04/) | Subtype polymorphism, abstract classes, interfaces | `Animal`/`Cat`/`Dog` with virtual destructors, a `Brain` that has to survive a copy, then the `AMateria`/`ICharacter`/`IMateriaSource` interfaces of a small materia system |
 | [Module-05](Module-05/) | Repetition and exceptions | A `Bureaucrat` and a hierarchy of `AForm`s: signed forms, executed forms, a form factory (`Intern`), and exceptions for every grade that goes out of range |
 | [Module-06](Module-06/) | C++ casts | `ScalarConverter` (char/int/float/double conversion with overflow detection), a `Serializer` that round-trips a pointer through `uintptr_t`, and type identification through `dynamic_cast` on a polymorphic base |
@@ -63,6 +65,10 @@ Module-00/
   ex00/ ex01/ ex02/     one exercise per folder, each with a Makefile
 Module-01/
   ex00/ … ex06/
+Module-02/
+  ex00/ … ex03/
+Module-03/
+  ex00/ … ex03/
 Module-04/
   ex00/ ex01/ ex02/ ex03/     one exercise per folder, each with a Makefile
 Module-05/
