@@ -4,8 +4,4 @@ objs/
 *.d
 *.a
 *.so
-Module-*/ex*/[A-Za-z]*
-!*.cpp
-!*.hpp
-!*.tpp
 .DS_Store
