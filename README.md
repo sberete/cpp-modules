@@ -18,9 +18,10 @@ the point where a class replaced a struct, where inheritance became
 virtual, where an exception replaced a return code, where a template
 replaced a copy-paste, where a container replaced a hand-rolled array.
 
-The original repositories are archived, not deleted. Their git history is
-here too: each module was imported with `git subtree`, so
-`git log Module-04/` shows the commits as they were written.
+The ten original repositories were deleted once their content was here. Their
+commits are kept: modules 00, 01 and 04 to 09 were imported with `git subtree`,
+so their history is part of this repository, and the commits of modules 02 and
+03 are kept on the `archive/original-modules` branch.
 
 ## The modules
 
@@ -79,9 +80,8 @@ Module-09/
 ```
 
 Build outputs (`objs/`, binaries) are ignored. A few of the original
-repositories had committed object files; they were removed when the modules
-were imported, and the history that contains them stays in the archived
-repositories.
+repositories had committed object files; they are not in the working tree here,
+but they remain in the imported history.
 
 ## What I would do differently
 
