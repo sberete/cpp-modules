@@ -36,6 +36,7 @@ here too: each module was imported with `git subtree`, so
 | [Module-09](Module-09/) | STL and algorithmic constraints | `BitcoinExchange` (CSV lookup and validation), `RPN` (a stack calculator), and `PmergeMe` (Ford-Johnson merge-insert sort over two different containers, with timing) |
 
 ## Build and run
+
 Every exercise has its own `Makefile`, its own binary, and no dependency
 beyond a C++98 compiler:
 
