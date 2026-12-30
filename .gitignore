@@ -1,0 +1,10 @@
+# Build outputs are never committed
+objs/
+*.o
+*.d
+*.a
+*.so
+Module-*/ex*/[A-Za-z]*
+!*.cpp
+!*.hpp
+!*.tpp
