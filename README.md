@@ -1,9 +1,10 @@
 # cpp-modules
 
 My C++ object-oriented learning path, from the 42 curriculum, in one place:
-six modules, twenty exercises, each one a small program built to make one
-idea of C++ explicit — polymorphism, exceptions, casts, templates, the STL,
-and finally the algorithms that tie them together.
+eight modules, thirty exercises, each one a small program built to make one
+idea of C++ explicit — classes, references, inheritance, polymorphism,
+exceptions, casts, templates, the STL, and finally the algorithms that tie
+them together.
 
 Each module was written to the 42 rules: C++98 (module 09 included), a
 `Makefile` per exercise, `-Wall -Wextra -Werror`, no external library, and
@@ -11,11 +12,11 @@ the canonical class form (constructors, copy, assignment, destructor).
 
 ## Why one repository
 
-These were six separate repositories while I was learning. Kept apart, they
-read as six abandoned folders; together, in order, they read as a
-progression: the point where inheritance became virtual, where an exception
-replaced a return code, where a template replaced a copy-paste, where a
-container replaced a hand-rolled array.
+These were separate repositories while I was learning. Kept apart, they
+read as abandoned folders; together, in order, they read as a progression:
+the point where a class replaced a struct, where inheritance became
+virtual, where an exception replaced a return code, where a template
+replaced a copy-paste, where a container replaced a hand-rolled array.
 
 The original repositories are archived, not deleted. Their git history is
 here too: each module was imported with `git subtree`, so
@@ -25,6 +26,8 @@ here too: each module was imported with `git subtree`, so
 
 | Module | Theme | What it is |
 |---|---|---|
+| [Module-00](Module-00/) | Namespaces, classes, member functions, streams | `megaphone` (the first program: strings, streams, namespaces), a `PhoneBook` with `Contact` class and `std::iostream`, and an `Account` class that reproduces a given log exactly |
+| [Module-01](Module-01/) | Memory allocation, references, pointers to members | `Zombie` on the stack and on the heap, a zombie horde allocated in one go, references, `Weapon` with `HumanA`/`HumanB`, a `sed`-like file replacer, and `Harl` filtered by log level |
 | [Module-04](Module-04/) | Subtype polymorphism, abstract classes, interfaces | `Animal`/`Cat`/`Dog` with virtual destructors, a `Brain` that has to survive a copy, then the `AMateria`/`ICharacter`/`IMateriaSource` interfaces of a small materia system |
 | [Module-05](Module-05/) | Repetition and exceptions | A `Bureaucrat` and a hierarchy of `AForm`s: signed forms, executed forms, a form factory (`Intern`), and exceptions for every grade that goes out of range |
 | [Module-06](Module-06/) | C++ casts | `ScalarConverter` (char/int/float/double conversion with overflow detection), a `Serializer` that round-trips a pointer through `uintptr_t`, and type identification through `dynamic_cast` on a polymorphic base |
@@ -33,7 +36,6 @@ here too: each module was imported with `git subtree`, so
 | [Module-09](Module-09/) | STL and algorithmic constraints | `BitcoinExchange` (CSV lookup and validation), `RPN` (a stack calculator), and `PmergeMe` (Ford-Johnson merge-insert sort over two different containers, with timing) |
 
 ## Build and run
-
 Every exercise has its own `Makefile`, its own binary, and no dependency
 beyond a C++98 compiler:
 
@@ -56,6 +58,10 @@ README or a usage message in `main` describing what it expects.
 ## Layout
 
 ```
+Module-00/
+  ex00/ ex01/ ex02/     one exercise per folder, each with a Makefile
+Module-01/
+  ex00/ … ex06/
 Module-04/
   ex00/ ex01/ ex02/ ex03/     one exercise per folder, each with a Makefile
 Module-05/
